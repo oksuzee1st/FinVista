@@ -33,3 +33,6 @@ bash installer_macos/build_dmg.sh
 
 chmod +x installer_macos/*.sh
 bash installer_macos/build_dmg.sh
+
+
+grep -n -E '@main|^import |^let |^var |^print\(' installer_macos/FINVISTAInstaller.swift
