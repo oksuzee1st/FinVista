@@ -30,3 +30,6 @@ hdiutil version
 cd ~/FINVISTA
 chmod +x installer_macos/*.sh
 bash installer_macos/build_dmg.sh
+
+chmod +x installer_macos/*.sh
+bash installer_macos/build_dmg.sh
