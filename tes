@@ -7,3 +7,21 @@ hdiutil
 cd ~/FINVISTA
 chmod +x installer_macos/*.sh
 bash installer_macos/build_dmg.sh
+
+echo "=== macOS ==="
+sw_vers
+
+echo "=== Developer Tools ==="
+xcode-select -p
+
+echo "=== Swift ==="
+swiftc --version
+
+echo "=== rsync ==="
+rsync --version | head -n 1
+
+echo "=== lipo ==="
+xcrun --find lipo
+
+echo "=== hdiutil ==="
+hdiutil version
