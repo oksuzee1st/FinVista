@@ -1,3 +1,4 @@
+xcode-select -p
 swiftc --version
 rsync --version
 lipo -version
